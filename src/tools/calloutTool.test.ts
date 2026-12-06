@@ -1,9 +1,9 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import calloutTool, { isCalloutDraft } from './calloutTool';
-import type { ToolContext } from './registry';
+import type { NormalizedPointerEvent, ToolContext } from './registry';
 
 function makeEvent(x: number, y: number): NormalizedPointerEvent {
-  return { point: { x, y }, shiftKey: false, ctrlKey: false, metaKey: false, altKey: false };
+  return { point: { x, y }, shiftKey: false, ctrlKey: false, metaKey: false };
 }
 
 describe('calloutTool', () => {

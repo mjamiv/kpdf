@@ -63,7 +63,7 @@ describe('penTool', () => {
         expect(action.annotation.points.length).toBeGreaterThan(1);
         expect(action.annotation.thickness).toBe(0.0025);
         expect(action.annotation.strokeWidths).toBeDefined();
-        expect(action.annotation.strokeWidths.length).toBe(action.annotation.points.length);
+        expect(action.annotation.strokeWidths!.length).toBe(action.annotation.points.length);
       }
     }
   });
